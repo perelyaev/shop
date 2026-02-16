@@ -1,7 +1,7 @@
 import React from 'react';
 import { Checkbox } from '../ui/checkbox'
 
-interface IProps {
+export interface IFilterCheckboxProps {
   text: string
   value: string
   endAdorment?: React.ReactNode
@@ -9,7 +9,7 @@ interface IProps {
   checked?: boolean
 }
 
-export const FilterCheckbox: React.FC<IProps> = ({ 
+export const FilterCheckbox: React.FC<IFilterCheckboxProps> = ({ 
   text,
   value,
   endAdorment,
